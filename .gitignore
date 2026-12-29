@@ -1,0 +1,8 @@
+# TIA Portal temporary, log, lock, and cache files
+Logs/
+TMP/
+IM/
+*.lck
+*.lock
+*.bak
+~$*
